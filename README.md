@@ -6,6 +6,8 @@ This project is the free first step: a page that reads an ECU binary **locally i
 
 **Tool:** https://datrix-web.github.io/ecu/send/
 
+**Reel (30s, no sound needed):** https://datrix-web.github.io/media/datrix-ecu-reel.mp4
+
 ## Coverage, honestly
 
 | What | Count |
